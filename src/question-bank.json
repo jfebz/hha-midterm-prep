@@ -1,0 +1,3854 @@
+{
+  "title": "HHA Midterm Prep: Chapters 1–7",
+  "version": "1.0.0",
+  "source": "Original practice questions based on the supplied Hartman Providing Home Care, 7th edition workbook photos, pp. 1–23, 25–31, 33–39. Not the official answer key or actual midterm. Explanations add concise teaching context; emergency advice is not a substitute for training.",
+  "questionCount": 136,
+  "rapidReviewCount": 35,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Home Care and the Healthcare System",
+      "questionCount": 15
+    },
+    {
+      "id": 2,
+      "title": "The Home Health Aide and the Care Team",
+      "questionCount": 20
+    },
+    {
+      "id": 3,
+      "title": "Legal and Ethical Issues",
+      "questionCount": 17
+    },
+    {
+      "id": 4,
+      "title": "Communication and Diversity",
+      "questionCount": 24
+    },
+    {
+      "id": 5,
+      "title": "Infection Prevention and Standard Precautions",
+      "questionCount": 28
+    },
+    {
+      "id": 6,
+      "title": "Safety and Body Mechanics",
+      "questionCount": 16
+    },
+    {
+      "id": 7,
+      "title": "Emergency Care and Disaster Preparation",
+      "questionCount": 16
+    }
+  ],
+  "questions": [
+    {
+      "id": "C1-001",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "Which program primarily provides health insurance for people age 65 or older and certain younger people with disabilities?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Medicare"
+        },
+        {
+          "id": "B",
+          "text": "Assisted living"
+        },
+        {
+          "id": "C",
+          "text": "Medicaid"
+        },
+        {
+          "id": "D",
+          "text": "Hospice"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Medicare eligibility is generally based on age or qualifying conditions.",
+      "rapidReview": true
+    },
+    {
+      "id": "C1-002",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "Which program helps eligible people with low income pay for health care?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rehabilitation"
+        },
+        {
+          "id": "B",
+          "text": "Private duty care"
+        },
+        {
+          "id": "C",
+          "text": "Medicare only"
+        },
+        {
+          "id": "D",
+          "text": "Medicaid"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Medicaid is a public health insurance program for eligible people, including those with low income.",
+      "rapidReview": true
+    },
+    {
+      "id": "C1-003",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "What is another name used for a long-term care facility in the workbook?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Home health agency"
+        },
+        {
+          "id": "B",
+          "text": "Adult day services center"
+        },
+        {
+          "id": "C",
+          "text": "Acute care hospital"
+        },
+        {
+          "id": "D",
+          "text": "Skilled nursing facility"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A skilled nursing facility can provide long-term nursing care.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-004",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "Who is a typical assisted living resident?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Someone needing emergency surgery"
+        },
+        {
+          "id": "B",
+          "text": "Someone needing no support of any kind"
+        },
+        {
+          "id": "C",
+          "text": "Someone receiving only intensive hospital care"
+        },
+        {
+          "id": "D",
+          "text": "Someone needing help with some daily tasks"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assisted living supports daily activities while promoting independence.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-005",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "What type of care helps restore function after injury or illness?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hospice"
+        },
+        {
+          "id": "B",
+          "text": "Rehabilitation"
+        },
+        {
+          "id": "C",
+          "text": "Respite only"
+        },
+        {
+          "id": "D",
+          "text": "Acute care only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rehabilitation aims to improve function.",
+      "rapidReview": true
+    },
+    {
+      "id": "C1-006",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "Which care focuses on comfort for someone with a prognosis of about six months or less?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hospice care"
+        },
+        {
+          "id": "B",
+          "text": "Assisted living"
+        },
+        {
+          "id": "C",
+          "text": "Rehabilitation"
+        },
+        {
+          "id": "D",
+          "text": "Acute care"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hospice focuses on comfort and quality of life near the end of life.",
+      "rapidReview": true
+    },
+    {
+      "id": "C1-007",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "What are healthcare providers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "People or organizations that deliver care"
+        },
+        {
+          "id": "B",
+          "text": "People who only pay insurance claims"
+        },
+        {
+          "id": "C",
+          "text": "Buildings where care occurs"
+        },
+        {
+          "id": "D",
+          "text": "Insurance premiums"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Providers deliver healthcare services; payers finance them.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-008",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 1,
+      "question": "What are HMOs and PPOs examples of?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Emergency response agencies"
+        },
+        {
+          "id": "B",
+          "text": "Medical equipment suppliers"
+        },
+        {
+          "id": "C",
+          "text": "Types of rehabilitation"
+        },
+        {
+          "id": "D",
+          "text": "Managed-care insurance plans"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "These plans use networks and other methods to manage healthcare costs.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-009",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 2,
+      "question": "Which is generally a requirement for Medicare-covered home health services?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The person is homebound and meets coverage requirements"
+        },
+        {
+          "id": "B",
+          "text": "The person wants unlimited housecleaning"
+        },
+        {
+          "id": "C",
+          "text": "The person must be over age 80"
+        },
+        {
+          "id": "D",
+          "text": "The person requests round-the-clock care"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Medicare home health eligibility includes homebound status and qualifying care needs.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-010",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 2,
+      "question": "Which service is not normally covered as a continuous Medicare home health benefit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eligible home health aide services"
+        },
+        {
+          "id": "B",
+          "text": "Qualifying physical therapy"
+        },
+        {
+          "id": "C",
+          "text": "24-hour-a-day home care"
+        },
+        {
+          "id": "D",
+          "text": "Qualifying intermittent skilled nursing"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Medicare does not generally cover round-the-clock home care.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-011",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 2,
+      "question": "In what year was Medicare created?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1959"
+        },
+        {
+          "id": "B",
+          "text": "1965"
+        },
+        {
+          "id": "C",
+          "text": "1912"
+        },
+        {
+          "id": "D",
+          "text": "1996"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Medicare was established in 1965.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-012",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 2,
+      "question": "Why has demand for home care increased?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All hospital care is free"
+        },
+        {
+          "id": "B",
+          "text": "Families no longer need healthcare"
+        },
+        {
+          "id": "C",
+          "text": "Health insurance always pays every cost"
+        },
+        {
+          "id": "D",
+          "text": "More older adults and people with chronic diseases"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "An aging population and chronic illness increase demand for home-based care.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-013",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 2,
+      "question": "What is the purpose of a diagnosis-related group (DRG)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To determine a client's religion"
+        },
+        {
+          "id": "B",
+          "text": "To create a patient support group"
+        },
+        {
+          "id": "C",
+          "text": "To classify hospital cases for payment"
+        },
+        {
+          "id": "D",
+          "text": "To assign an HHA a work schedule"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DRGs are used to classify hospital stays for payment.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-014",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 3,
+      "question": "If the cost of providing care exceeds a fixed Medicare payment, what happens to the agency?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It bills the aide for the difference"
+        },
+        {
+          "id": "B",
+          "text": "It loses money on that care"
+        },
+        {
+          "id": "C",
+          "text": "It automatically receives double payment"
+        },
+        {
+          "id": "D",
+          "text": "It receives a guaranteed profit"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "When costs exceed payment, the difference is a loss to the agency.",
+      "rapidReview": false
+    },
+    {
+      "id": "C1-015",
+      "chapter": 1,
+      "topic": "Home Care and the Healthcare System",
+      "sourcePage": 4,
+      "question": "How should an HHA regard herself in a client's home?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The owner of the home"
+        },
+        {
+          "id": "B",
+          "text": "A guest who respects the client's property and customs"
+        },
+        {
+          "id": "C",
+          "text": "A visitor who can ignore the care plan"
+        },
+        {
+          "id": "D",
+          "text": "The person who sets all household rules"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Home care requires respect for the client's home and preferences.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-001",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "Who is at the center of the care team?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The physician alone"
+        },
+        {
+          "id": "B",
+          "text": "The insurance company"
+        },
+        {
+          "id": "C",
+          "text": "The office manager"
+        },
+        {
+          "id": "D",
+          "text": "The client"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Care is organized around the client's needs, priorities and goals.",
+      "rapidReview": true
+    },
+    {
+      "id": "C2-002",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "Who diagnoses illnesses and prescribes treatment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Physician"
+        },
+        {
+          "id": "B",
+          "text": "Occupational therapist"
+        },
+        {
+          "id": "C",
+          "text": "Home health aide"
+        },
+        {
+          "id": "D",
+          "text": "Medical social worker"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Diagnosis and prescribing are responsibilities of authorized healthcare professionals such as physicians.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-003",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "Who helps a client improve movement through therapeutic exercises?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Speech-language pathologist"
+        },
+        {
+          "id": "B",
+          "text": "Registered dietitian"
+        },
+        {
+          "id": "C",
+          "text": "Billing clerk"
+        },
+        {
+          "id": "D",
+          "text": "Physical therapist"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Physical therapy focuses on movement and physical function.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-004",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "Who teaches clients to adapt daily activities using assistive devices?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Occupational therapist"
+        },
+        {
+          "id": "B",
+          "text": "Registered dietitian"
+        },
+        {
+          "id": "C",
+          "text": "Physician only"
+        },
+        {
+          "id": "D",
+          "text": "Medical social worker"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Occupational therapy supports daily living skills and adaptations.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-005",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "Who helps a client with communication disorders?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Speech-language pathologist"
+        },
+        {
+          "id": "B",
+          "text": "Physical therapist"
+        },
+        {
+          "id": "C",
+          "text": "Registered dietitian"
+        },
+        {
+          "id": "D",
+          "text": "Medical social worker"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Speech-language pathologists assess and treat communication difficulties.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-006",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "Who can help arrange counseling or community meal services?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Medical social worker"
+        },
+        {
+          "id": "B",
+          "text": "Billing clerk"
+        },
+        {
+          "id": "C",
+          "text": "Physical therapist"
+        },
+        {
+          "id": "D",
+          "text": "Speech-language pathologist"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Social workers connect clients with support resources.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-007",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "Who assesses nutritional needs and develops an appropriate diet?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Home health aide"
+        },
+        {
+          "id": "B",
+          "text": "Occupational therapist"
+        },
+        {
+          "id": "C",
+          "text": "Receptionist"
+        },
+        {
+          "id": "D",
+          "text": "Registered dietitian"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A dietitian assesses nutrition and plans appropriate dietary care.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-008",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 5,
+      "question": "What is an appropriate HHA responsibility?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Independently change treatment orders"
+        },
+        {
+          "id": "B",
+          "text": "Prescribe medication"
+        },
+        {
+          "id": "C",
+          "text": "Diagnose new conditions"
+        },
+        {
+          "id": "D",
+          "text": "Perform assigned personal care and report observations"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The aide provides assigned care and reports changes to the care team.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-009",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 6,
+      "question": "A client asks an HHA to perform a task not on the care plan. What should the HHA do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perform it if the client insists"
+        },
+        {
+          "id": "B",
+          "text": "Ignore the client completely"
+        },
+        {
+          "id": "C",
+          "text": "Explain the limitation and report the request to the supervisor"
+        },
+        {
+          "id": "D",
+          "text": "Perform it if extra time is available"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The HHA must follow the assignment and seek guidance about additional requests.",
+      "rapidReview": true
+    },
+    {
+      "id": "C2-010",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 6,
+      "question": "Which task is outside the ordinary HHA scope of practice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Helping with bathing"
+        },
+        {
+          "id": "B",
+          "text": "Reporting observations"
+        },
+        {
+          "id": "C",
+          "text": "Assisting with assigned grooming"
+        },
+        {
+          "id": "D",
+          "text": "Prescribing medication"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Prescribing is not an HHA responsibility.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-011",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 6,
+      "question": "How is a client care plan prepared?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only according to the aide's preferences"
+        },
+        {
+          "id": "B",
+          "text": "Only after a client is discharged"
+        },
+        {
+          "id": "C",
+          "text": "Individually for each client"
+        },
+        {
+          "id": "D",
+          "text": "Identically for all clients with the same diagnosis"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Care plans reflect individual client needs and assigned interventions.",
+      "rapidReview": true
+    },
+    {
+      "id": "C2-012",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 7,
+      "question": "What minimum training hours does the workbook identify for HHAs at Medicare-participating agencies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 hours"
+        },
+        {
+          "id": "B",
+          "text": "75 hours"
+        },
+        {
+          "id": "C",
+          "text": "100 hours"
+        },
+        {
+          "id": "D",
+          "text": "30 hours"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The workbook teaches the federal minimum of 75 hours; additional local requirements may apply.",
+      "rapidReview": true
+    },
+    {
+      "id": "C2-013",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 7,
+      "question": "What minimum annual in-service training does the workbook identify?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 hours"
+        },
+        {
+          "id": "B",
+          "text": "12 hours"
+        },
+        {
+          "id": "C",
+          "text": "6 hours"
+        },
+        {
+          "id": "D",
+          "text": "75 hours"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The workbook specifies at least 12 hours of annual in-service education.",
+      "rapidReview": true
+    },
+    {
+      "id": "C2-014",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 7,
+      "question": "Which agency establishes workplace safety rules concerning hazards such as bloodborne pathogens?",
+      "options": [
+        {
+          "id": "A",
+          "text": "OSHA"
+        },
+        {
+          "id": "B",
+          "text": "Department of Education"
+        },
+        {
+          "id": "C",
+          "text": "Office of the Attorney General"
+        },
+        {
+          "id": "D",
+          "text": "EPA"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "OSHA is the Occupational Safety and Health Administration.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-015",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 7,
+      "question": "What does the chain of command describe?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The route to a client's home"
+        },
+        {
+          "id": "B",
+          "text": "The line of authority within an agency"
+        },
+        {
+          "id": "C",
+          "text": "The list of client diagnoses"
+        },
+        {
+          "id": "D",
+          "text": "The order of meal service"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "It identifies whom workers report to and who has authority.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-016",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 7,
+      "question": "What does liability mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Having permission to prescribe"
+        },
+        {
+          "id": "B",
+          "text": "Being legally responsible for harm"
+        },
+        {
+          "id": "C",
+          "text": "Being on time for work"
+        },
+        {
+          "id": "D",
+          "text": "Receiving a work assignment"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Liability refers to legal responsibility.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-017",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 8,
+      "question": "A client offers an HHA a gift that agency policy prohibits. What is the professional response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask for cash instead"
+        },
+        {
+          "id": "B",
+          "text": "Accept the gift secretly"
+        },
+        {
+          "id": "C",
+          "text": "Politely refuse and explain the policy"
+        },
+        {
+          "id": "D",
+          "text": "Accept it if the client insists"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Professional boundaries and agency policies must be respected.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-018",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 9,
+      "question": "Why should an HHA involve a client in planning the day's schedule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To transfer all responsibility to the client"
+        },
+        {
+          "id": "B",
+          "text": "To eliminate communication with the supervisor"
+        },
+        {
+          "id": "C",
+          "text": "To respect preferences and support independence"
+        },
+        {
+          "id": "D",
+          "text": "To avoid following the care plan"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Involving the client supports dignity and person-centered care.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-019",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 9,
+      "question": "Which grooming choice is appropriate for an HHA?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dangling earrings and open-back shoes"
+        },
+        {
+          "id": "B",
+          "text": "Long acrylic nails"
+        },
+        {
+          "id": "C",
+          "text": "An identification badge and supportive shoes"
+        },
+        {
+          "id": "D",
+          "text": "Strong perfume and loose jewelry"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Safe, clean grooming and identification are professional expectations.",
+      "rapidReview": false
+    },
+    {
+      "id": "C2-020",
+      "chapter": 2,
+      "topic": "The Home Health Aide and the Care Team",
+      "sourcePage": 10,
+      "question": "What does being proactive mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anticipating potential needs and problems"
+        },
+        {
+          "id": "B",
+          "text": "Ignoring client concerns"
+        },
+        {
+          "id": "C",
+          "text": "Waiting until every problem becomes serious"
+        },
+        {
+          "id": "D",
+          "text": "Avoiding all feedback"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A proactive aide anticipates needs while staying within the assigned role.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-001",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 11,
+      "question": "An HHA tells friends the name and diagnosis of a client. What is the problem?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It violates confidentiality"
+        },
+        {
+          "id": "B",
+          "text": "It is required by agency policy"
+        },
+        {
+          "id": "C",
+          "text": "It is acceptable if the friends are trustworthy"
+        },
+        {
+          "id": "D",
+          "text": "It is a normal part of public education"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Client information must only be shared through authorized channels.",
+      "rapidReview": true
+    },
+    {
+      "id": "C3-002",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 12,
+      "question": "What is the difference between assault and battery?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Battery means threatening without contact"
+        },
+        {
+          "id": "B",
+          "text": "Assault creates fear of harm; battery involves unwanted physical contact"
+        },
+        {
+          "id": "C",
+          "text": "Both refer only to neglect"
+        },
+        {
+          "id": "D",
+          "text": "Assault is always financial; battery is always verbal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The workbook distinguishes threats or fear from unauthorized touching.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-003",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 12,
+      "question": "What is neglect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keeping client information confidential"
+        },
+        {
+          "id": "B",
+          "text": "Failure to provide needed care that causes harm"
+        },
+        {
+          "id": "C",
+          "text": "Reporting a change in condition"
+        },
+        {
+          "id": "D",
+          "text": "Giving a client a choice"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Neglect involves failing to meet necessary care needs.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-004",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 12,
+      "question": "Taking a client's money without permission is an example of what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Therapeutic communication"
+        },
+        {
+          "id": "B",
+          "text": "Negligence only"
+        },
+        {
+          "id": "C",
+          "text": "Involuntary seclusion"
+        },
+        {
+          "id": "D",
+          "text": "Financial abuse"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Financial abuse includes improper use of money or assets.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-005",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 12,
+      "question": "Separating a person from others against their will is called what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Person-centered care"
+        },
+        {
+          "id": "B",
+          "text": "Rehabilitation"
+        },
+        {
+          "id": "C",
+          "text": "Involuntary seclusion"
+        },
+        {
+          "id": "D",
+          "text": "Financial abuse"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Involuntary seclusion means unwanted isolation from others.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-006",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 12,
+      "question": "Restraining a person unlawfully and restricting movement is what?",
+      "options": [
+        {
+          "id": "A",
+          "text": "False imprisonment"
+        },
+        {
+          "id": "B",
+          "text": "Advance planning"
+        },
+        {
+          "id": "C",
+          "text": "Consent"
+        },
+        {
+          "id": "D",
+          "text": "Confidentiality"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "False imprisonment concerns unlawful restriction of freedom.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-007",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 13,
+      "question": "What should an HHA do when abuse is suspected?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Confront the suspected abuser alone"
+        },
+        {
+          "id": "B",
+          "text": "Wait until there is proof"
+        },
+        {
+          "id": "C",
+          "text": "Report it immediately according to agency policy and applicable requirements"
+        },
+        {
+          "id": "D",
+          "text": "Ask unrelated clients for advice"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Suspicion should be reported; aides do not need to investigate or prove abuse first.",
+      "rapidReview": true
+    },
+    {
+      "id": "C3-008",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 13,
+      "question": "What is a mandated reporter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A worker who can choose whether to report"
+        },
+        {
+          "id": "B",
+          "text": "A person who creates advertisements"
+        },
+        {
+          "id": "C",
+          "text": "A client who refuses care"
+        },
+        {
+          "id": "D",
+          "text": "A person legally required to report specified suspected abuse or neglect"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Mandated reporting duties depend on applicable law and role.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-009",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 13,
+      "question": "A client refuses a bath. What should the HHA do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Respect the refusal and report it to the supervisor"
+        },
+        {
+          "id": "B",
+          "text": "Offer money for compliance"
+        },
+        {
+          "id": "C",
+          "text": "Force the bath for hygiene"
+        },
+        {
+          "id": "D",
+          "text": "Threaten to leave the client without care"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Clients have the right to refuse care; the aide reports and documents as required.",
+      "rapidReview": true
+    },
+    {
+      "id": "C3-010",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 13,
+      "question": "Before performing an assigned procedure, what should the HHA do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait until the client is asleep"
+        },
+        {
+          "id": "B",
+          "text": "Distract the client and start without telling them"
+        },
+        {
+          "id": "C",
+          "text": "Explain the procedure to the client"
+        },
+        {
+          "id": "D",
+          "text": "Ask a friend to explain it later"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Explanation supports informed participation and dignity.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-011",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 13,
+      "question": "What is the purpose of HIPAA privacy protections?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To set all employee schedules"
+        },
+        {
+          "id": "B",
+          "text": "To protect the privacy and security of health information"
+        },
+        {
+          "id": "C",
+          "text": "To require clients to accept treatment"
+        },
+        {
+          "id": "D",
+          "text": "To provide automatic insurance to everyone"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "HIPAA protects health information in covered settings.",
+      "rapidReview": true
+    },
+    {
+      "id": "C3-012",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 14,
+      "question": "Which item can be protected health information in a patient's medical record?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A public bus timetable"
+        },
+        {
+          "id": "B",
+          "text": "An unlinked grocery advertisement"
+        },
+        {
+          "id": "C",
+          "text": "An unrelated public weather report"
+        },
+        {
+          "id": "D",
+          "text": "Social Security number"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Identifying information linked to health records can be PHI.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-013",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 14,
+      "question": "An unauthorized person asks about a client's medical condition. What should the HHA say?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask me after my shift"
+        },
+        {
+          "id": "B",
+          "text": "The information is confidential and cannot be shared"
+        },
+        {
+          "id": "C",
+          "text": "I will send the chart to you"
+        },
+        {
+          "id": "D",
+          "text": "I can tell you if you promise secrecy"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The aide must protect client confidentiality and refer requests through authorized channels.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-014",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 14,
+      "question": "What is an advance directive?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A document expressing healthcare wishes if a person cannot decide later"
+        },
+        {
+          "id": "B",
+          "text": "An insurance bill"
+        },
+        {
+          "id": "C",
+          "text": "A staff attendance record"
+        },
+        {
+          "id": "D",
+          "text": "A routine grocery list"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Advance directives help communicate healthcare preferences or appoint a decision maker.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-015",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 14,
+      "question": "What does a DNR order mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do not provide any care"
+        },
+        {
+          "id": "B",
+          "text": "Do not offer food"
+        },
+        {
+          "id": "C",
+          "text": "Do not perform CPR"
+        },
+        {
+          "id": "D",
+          "text": "Do not report emergencies"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DNR refers to resuscitation; other appropriate care continues.",
+      "rapidReview": true
+    },
+    {
+      "id": "C3-016",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 14,
+      "question": "What does a durable power of attorney for health care do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Appoints someone to make healthcare decisions when needed"
+        },
+        {
+          "id": "B",
+          "text": "Transfers every financial asset to a hospital"
+        },
+        {
+          "id": "C",
+          "text": "Assigns an aide a new work shift"
+        },
+        {
+          "id": "D",
+          "text": "Automatically cancels all medical treatment"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "It designates a healthcare decision maker under applicable rules.",
+      "rapidReview": false
+    },
+    {
+      "id": "C3-017",
+      "chapter": 3,
+      "topic": "Legal and Ethical Issues",
+      "sourcePage": 14,
+      "question": "What does DNI mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do not investigate"
+        },
+        {
+          "id": "B",
+          "text": "Do not insure"
+        },
+        {
+          "id": "C",
+          "text": "Do not intervene in any way"
+        },
+        {
+          "id": "D",
+          "text": "Do not intubate"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "DNI concerns placement of a breathing tube.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-001",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 15,
+      "question": "What are the basic steps in communication?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Listen without ever responding"
+        },
+        {
+          "id": "B",
+          "text": "Speak, interrupt, and leave"
+        },
+        {
+          "id": "C",
+          "text": "Send a message, receive it, and give feedback"
+        },
+        {
+          "id": "D",
+          "text": "Write, ignore, and repeat"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Feedback helps the sender verify that the message was understood.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-002",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 15,
+      "question": "Which is an example of nonverbal communication?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Asking for water aloud"
+        },
+        {
+          "id": "B",
+          "text": "Reading a report aloud"
+        },
+        {
+          "id": "C",
+          "text": "Saying hello"
+        },
+        {
+          "id": "D",
+          "text": "Pointing at a glass of water"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Gestures and facial expressions communicate without spoken words.",
+      "rapidReview": true
+    },
+    {
+      "id": "C4-003",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 16,
+      "question": "A client says everything is fine but looks angry. What should the HHA do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Describe the observation and ask for clarification"
+        },
+        {
+          "id": "B",
+          "text": "Tell the client how to feel"
+        },
+        {
+          "id": "C",
+          "text": "Ignore the conflicting message"
+        },
+        {
+          "id": "D",
+          "text": "Accuse the client of lying"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Clarification helps resolve conflicting verbal and nonverbal messages.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-004",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 16,
+      "question": "Which action demonstrates active listening?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Focus on the client and provide feedback"
+        },
+        {
+          "id": "B",
+          "text": "Finish every sentence for the client"
+        },
+        {
+          "id": "C",
+          "text": "Plan the response while ignoring the client"
+        },
+        {
+          "id": "D",
+          "text": "Pretend to understand"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Active listening involves attention and meaningful feedback.",
+      "rapidReview": true
+    },
+    {
+      "id": "C4-005",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 16,
+      "question": "A client reports a new symptom. What is the best communication response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diagnose the illness"
+        },
+        {
+          "id": "B",
+          "text": "Avoid discussing the symptom"
+        },
+        {
+          "id": "C",
+          "text": "Ask for more information and report appropriately"
+        },
+        {
+          "id": "D",
+          "text": "Recommend a medication"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Gather facts and report concerns rather than diagnosing or advising.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-006",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 17,
+      "question": "Which type of question encourages a detailed response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A leading accusation"
+        },
+        {
+          "id": "B",
+          "text": "Open-ended question"
+        },
+        {
+          "id": "C",
+          "text": "Yes-or-no question"
+        },
+        {
+          "id": "D",
+          "text": "A rhetorical question"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Open-ended questions invite more than a yes or no answer.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-007",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 17,
+      "question": "What is therapeutic communication intended to develop?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trust between client and aide"
+        },
+        {
+          "id": "B",
+          "text": "A friendship without boundaries"
+        },
+        {
+          "id": "C",
+          "text": "Permission to prescribe treatment"
+        },
+        {
+          "id": "D",
+          "text": "Agreement on all religious beliefs"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Therapeutic communication builds trust and supports client needs.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-008",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "Which statement is an objective fact rather than an opinion?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mr. Ford seems lonely."
+        },
+        {
+          "id": "B",
+          "text": "Mr. Ford drinks too much coffee."
+        },
+        {
+          "id": "C",
+          "text": "Mr. Ford should be happier."
+        },
+        {
+          "id": "D",
+          "text": "Mr. Ford drank three cups of coffee this morning."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A measurable observation is a fact rather than a personal judgment.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-009",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 19,
+      "question": "Which observation is subjective?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The client is coughing."
+        },
+        {
+          "id": "B",
+          "text": "The client reports a headache."
+        },
+        {
+          "id": "C",
+          "text": "The client has a visible rash."
+        },
+        {
+          "id": "D",
+          "text": "The client's pulse measures 110."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Subjective information is reported by the client rather than directly measured or observed.",
+      "rapidReview": true
+    },
+    {
+      "id": "C4-010",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 19,
+      "question": "Which observation is objective?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Feeling dizzy"
+        },
+        {
+          "id": "B",
+          "text": "Feeling sad"
+        },
+        {
+          "id": "C",
+          "text": "A reported toothache"
+        },
+        {
+          "id": "D",
+          "text": "Visible swelling of the ankle"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Visible swelling can be observed directly.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-011",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "What does NPO mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "New patient order"
+        },
+        {
+          "id": "B",
+          "text": "Normal pulse only"
+        },
+        {
+          "id": "C",
+          "text": "No physical observation"
+        },
+        {
+          "id": "D",
+          "text": "Nothing by mouth"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "NPO means nothing by mouth.",
+      "rapidReview": true
+    },
+    {
+      "id": "C4-012",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "What does PRN mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "As necessary"
+        },
+        {
+          "id": "B",
+          "text": "Out of bed"
+        },
+        {
+          "id": "C",
+          "text": "Before meals"
+        },
+        {
+          "id": "D",
+          "text": "After meals"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "PRN means as needed or as necessary.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-013",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "What does ROM mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rate of metabolism"
+        },
+        {
+          "id": "B",
+          "text": "Record of medication"
+        },
+        {
+          "id": "C",
+          "text": "Range of motion"
+        },
+        {
+          "id": "D",
+          "text": "Room observation method"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "ROM is the abbreviation for range of motion.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-014",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "What does SOB mean in the workbook's medical abbreviation list?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Shortness of breath"
+        },
+        {
+          "id": "B",
+          "text": "Signs of bleeding"
+        },
+        {
+          "id": "C",
+          "text": "Sitting on bench"
+        },
+        {
+          "id": "D",
+          "text": "Side of bed"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "SOB means shortness of breath in this context.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-015",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "What does I&O mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Infection and observation"
+        },
+        {
+          "id": "B",
+          "text": "Intake and output"
+        },
+        {
+          "id": "C",
+          "text": "Inhalation and oxygen"
+        },
+        {
+          "id": "D",
+          "text": "Injury and operation"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "I&O tracks intake and output.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-016",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "What do a.c. and p.c. mean, respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "After meals and before meals"
+        },
+        {
+          "id": "B",
+          "text": "Intake and output"
+        },
+        {
+          "id": "C",
+          "text": "Before meals and after meals"
+        },
+        {
+          "id": "D",
+          "text": "Morning and evening"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The workbook lists a.c. for before meals and p.c. for after meals.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-017",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 18,
+      "question": "What does TPR mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Temperature, pressure, rehabilitation"
+        },
+        {
+          "id": "B",
+          "text": "Temperature, pulse, respirations"
+        },
+        {
+          "id": "C",
+          "text": "Treatment, pain, recovery"
+        },
+        {
+          "id": "D",
+          "text": "Transfer, posture, rest"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "TPR refers to these three vital measurements.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-018",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 19,
+      "question": "Which event should be reported immediately to the supervisor?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A routine meal request"
+        },
+        {
+          "id": "B",
+          "text": "A normal greeting"
+        },
+        {
+          "id": "C",
+          "text": "A client falls"
+        },
+        {
+          "id": "D",
+          "text": "A scheduled family visit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A fall is an incident and requires prompt action and reporting.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-019",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 20,
+      "question": "When should care normally be documented?",
+      "options": [
+        {
+          "id": "A",
+          "text": "At the end of the next day"
+        },
+        {
+          "id": "B",
+          "text": "Immediately after care is given"
+        },
+        {
+          "id": "C",
+          "text": "Only when there is extra time"
+        },
+        {
+          "id": "D",
+          "text": "Before performing care"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Prompt documentation supports accuracy and continuity of care.",
+      "rapidReview": true
+    },
+    {
+      "id": "C4-020",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 20,
+      "question": "How should 8:25 p.m. be written in military time?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2125"
+        },
+        {
+          "id": "B",
+          "text": "1825"
+        },
+        {
+          "id": "C",
+          "text": "2025"
+        },
+        {
+          "id": "D",
+          "text": "0825"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Add 12 to the afternoon/evening hour, except for noon.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-021",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 20,
+      "question": "What is 1927 in regular time?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9:27 p.m."
+        },
+        {
+          "id": "B",
+          "text": "7:27 a.m."
+        },
+        {
+          "id": "C",
+          "text": "7:27 p.m."
+        },
+        {
+          "id": "D",
+          "text": "9:27 a.m."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Subtract 12 from 19 to obtain 7 p.m.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-022",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 21,
+      "question": "When taking a telephone message for a client, what should the HHA protect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The client's privacy"
+        },
+        {
+          "id": "B",
+          "text": "The caller's right to every medical detail"
+        },
+        {
+          "id": "C",
+          "text": "The aide's personal schedule only"
+        },
+        {
+          "id": "D",
+          "text": "The client's location in the bathroom"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Take a message without revealing unnecessary private information.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-023",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 22,
+      "question": "Which approach respects cultural and religious diversity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask about the client's preferences without imposing personal beliefs"
+        },
+        {
+          "id": "B",
+          "text": "Assume everyone has the same customs"
+        },
+        {
+          "id": "C",
+          "text": "Insist that clients follow the aide's beliefs"
+        },
+        {
+          "id": "D",
+          "text": "Ignore all dietary restrictions"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Respect individual beliefs, preferences and dietary needs.",
+      "rapidReview": false
+    },
+    {
+      "id": "C4-024",
+      "chapter": 4,
+      "topic": "Communication and Diversity",
+      "sourcePage": 23,
+      "question": "How should an HHA respond to combative behavior?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Argue until the client agrees"
+        },
+        {
+          "id": "B",
+          "text": "Keep the behavior secret from the care team"
+        },
+        {
+          "id": "C",
+          "text": "Stay calm, maintain safety and report the behavior"
+        },
+        {
+          "id": "D",
+          "text": "Take it personally and retaliate"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Remain professional, protect safety and communicate with the supervisor.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-001",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 25,
+      "question": "Which link in the chain of infection is interrupted by wearing gloves?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reservoir"
+        },
+        {
+          "id": "B",
+          "text": "Susceptible host"
+        },
+        {
+          "id": "C",
+          "text": "Mode of transmission"
+        },
+        {
+          "id": "D",
+          "text": "Infectious agent itself"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Gloves help block transfer of microorganisms.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-002",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 25,
+      "question": "A hepatitis B vaccination affects which link in the chain of infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mode of transmission"
+        },
+        {
+          "id": "B",
+          "text": "Portal of exit"
+        },
+        {
+          "id": "C",
+          "text": "Susceptible host"
+        },
+        {
+          "id": "D",
+          "text": "Reservoir"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Vaccination reduces a person's susceptibility to infection.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-003",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 25,
+      "question": "What is the most important routine action an HHA can take to prevent infection spread?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hand hygiene"
+        },
+        {
+          "id": "B",
+          "text": "Recapping needles"
+        },
+        {
+          "id": "C",
+          "text": "Holding soiled linen against clothing"
+        },
+        {
+          "id": "D",
+          "text": "Using gloves without washing hands"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hand hygiene is fundamental to infection prevention.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-004",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 25,
+      "question": "What environment supports growth of many microorganisms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frozen and dry"
+        },
+        {
+          "id": "B",
+          "text": "Bright and dry"
+        },
+        {
+          "id": "C",
+          "text": "Warm and moist"
+        },
+        {
+          "id": "D",
+          "text": "Cool and dry"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Many microorganisms grow well in warm, moist conditions.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-005",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 25,
+      "question": "For which clients should Standard Precautions be practiced?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only clients diagnosed with HIV"
+        },
+        {
+          "id": "B",
+          "text": "Only clients with tuberculosis"
+        },
+        {
+          "id": "C",
+          "text": "Every client"
+        },
+        {
+          "id": "D",
+          "text": "Only clients who request them"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Standard Precautions apply to all clients regardless of known infection status.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-006",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 26,
+      "question": "How are Transmission-Based Precautions used?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Instead of Standard Precautions"
+        },
+        {
+          "id": "B",
+          "text": "Only for clients who request them"
+        },
+        {
+          "id": "C",
+          "text": "Only after hand hygiene is discontinued"
+        },
+        {
+          "id": "D",
+          "text": "In addition to Standard Precautions"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Additional precautions depend on the route of transmission.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-007",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 26,
+      "question": "Where should used needles be discarded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recycling container"
+        },
+        {
+          "id": "B",
+          "text": "Puncture-resistant biohazard sharps container"
+        },
+        {
+          "id": "C",
+          "text": "A used disposable glove"
+        },
+        {
+          "id": "D",
+          "text": "Regular kitchen trash"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sharps require a designated puncture-resistant container.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-008",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 26,
+      "question": "How long should hands be scrubbed with soap and water?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 seconds"
+        },
+        {
+          "id": "B",
+          "text": "18 seconds"
+        },
+        {
+          "id": "C",
+          "text": "10 seconds"
+        },
+        {
+          "id": "D",
+          "text": "At least 20 seconds"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Twenty seconds is the workbook's handwashing time.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-009",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 26,
+      "question": "When should gloves be worn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When assisting with mouth care"
+        },
+        {
+          "id": "B",
+          "text": "When brushing intact healthy hair"
+        },
+        {
+          "id": "C",
+          "text": "When washing vegetables without other risks"
+        },
+        {
+          "id": "D",
+          "text": "When hanging clean laundry"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Mouth care involves contact with mucous membranes and body fluids.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-010",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 26,
+      "question": "Which PPE protects the eyes against splashes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gloves"
+        },
+        {
+          "id": "B",
+          "text": "Shoe covers"
+        },
+        {
+          "id": "C",
+          "text": "Goggles"
+        },
+        {
+          "id": "D",
+          "text": "Gown"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Goggles provide eye protection.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-011",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 27,
+      "question": "What is the usual donning order for PPE in this workbook exercise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gloves, mask, gown, eye protection, hand hygiene"
+        },
+        {
+          "id": "B",
+          "text": "Hand hygiene, gown, mask, eye protection, gloves"
+        },
+        {
+          "id": "C",
+          "text": "Eye protection, gloves, mask, gown, hand hygiene"
+        },
+        {
+          "id": "D",
+          "text": "Mask, gloves, gown, eye protection, hand hygiene"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Gloves are put on last in this sequence.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-012",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 27,
+      "question": "What is the usual doffing order for PPE in this workbook exercise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eye protection, mask, hand hygiene, gown, gloves"
+        },
+        {
+          "id": "B",
+          "text": "Mask, gown, gloves, eye protection, hand hygiene"
+        },
+        {
+          "id": "C",
+          "text": "Hand hygiene, mask, gloves, gown, eye protection"
+        },
+        {
+          "id": "D",
+          "text": "Gloves, eye protection, gown, mask, hand hygiene"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Remove contaminated PPE safely and finish with hand hygiene; follow agency-specific procedures.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-013",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 27,
+      "question": "What is the appropriate response to a urine spill?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use bare hands and a household sponge"
+        },
+        {
+          "id": "B",
+          "text": "Use the same dirty cloth on other surfaces"
+        },
+        {
+          "id": "C",
+          "text": "Wipe with a dry cloth and leave it"
+        },
+        {
+          "id": "D",
+          "text": "Wear PPE, absorb the spill, clean and disinfect, dispose safely, wash hands"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Body-fluid spills require protective equipment, cleaning, disinfection and safe disposal.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-014",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 27,
+      "question": "Which precautions are used for tuberculosis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Airborne Precautions"
+        },
+        {
+          "id": "B",
+          "text": "No additional precautions"
+        },
+        {
+          "id": "C",
+          "text": "Contact Precautions only"
+        },
+        {
+          "id": "D",
+          "text": "Droplet Precautions only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Infectious pulmonary TB can spread through the air.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-015",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 27,
+      "question": "Which additional precautions are typically used for influenza in the workbook?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Droplet Precautions"
+        },
+        {
+          "id": "B",
+          "text": "Contact Precautions only"
+        },
+        {
+          "id": "C",
+          "text": "Airborne Precautions only"
+        },
+        {
+          "id": "D",
+          "text": "No Standard Precautions"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The workbook associates influenza with droplet transmission.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-016",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 27,
+      "question": "Which precautions are associated with C. difficile and conjunctivitis in the workbook?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No precautions"
+        },
+        {
+          "id": "B",
+          "text": "Droplet Precautions only"
+        },
+        {
+          "id": "C",
+          "text": "Airborne Precautions only"
+        },
+        {
+          "id": "D",
+          "text": "Contact Precautions"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Contact precautions help prevent spread through contaminated surfaces or direct contact.",
+      "rapidReview": true
+    },
+    {
+      "id": "C5-017",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 28,
+      "question": "How does sterilization differ from disinfection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sterilization only removes visible dirt"
+        },
+        {
+          "id": "B",
+          "text": "Sterilization destroys all microorganisms including spores; disinfection does not necessarily destroy all"
+        },
+        {
+          "id": "C",
+          "text": "Both mean handwashing with plain water"
+        },
+        {
+          "id": "D",
+          "text": "Disinfection always destroys every spore"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Sterilization eliminates all forms of microbial life; disinfection is less comprehensive.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-018",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 28,
+      "question": "Which exposure can transmit bloodborne infections?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Talking to a client"
+        },
+        {
+          "id": "B",
+          "text": "Infected blood entering the bloodstream"
+        },
+        {
+          "id": "C",
+          "text": "Sharing a room"
+        },
+        {
+          "id": "D",
+          "text": "Hugging a client"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Bloodborne pathogens can spread through blood exposures, including needlesticks.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-019",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 28,
+      "question": "How does HIV affect the body?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It reduces blood flow to the brain as its main effect"
+        },
+        {
+          "id": "B",
+          "text": "It directly causes hearing loss"
+        },
+        {
+          "id": "C",
+          "text": "It causes diabetes in every client"
+        },
+        {
+          "id": "D",
+          "text": "It weakens the immune system"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "HIV attacks the immune system and reduces its ability to fight infections if untreated.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-020",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 28,
+      "question": "How can hepatitis B be transmitted?",
+      "options": [
+        {
+          "id": "A",
+          "text": "By hugging"
+        },
+        {
+          "id": "B",
+          "text": "By sharing a room"
+        },
+        {
+          "id": "C",
+          "text": "By casual conversation"
+        },
+        {
+          "id": "D",
+          "text": "Through infected blood or contaminated needles"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "HBV can spread through infected blood and certain body fluids.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-021",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 28,
+      "question": "Which vaccine must employers offer without cost to eligible occupationally exposed employees?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hepatitis C vaccine"
+        },
+        {
+          "id": "B",
+          "text": "A vaccine for every bloodborne infection"
+        },
+        {
+          "id": "C",
+          "text": "HIV vaccine"
+        },
+        {
+          "id": "D",
+          "text": "Hepatitis B vaccine"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Hepatitis B vaccination is the workbook's occupational exposure prevention example.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-022",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 29,
+      "question": "Which statement about HIV prevention is accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Avoid sharing needles; preventive medicines can reduce risk"
+        },
+        {
+          "id": "B",
+          "text": "Abstinence means having sex with one partner"
+        },
+        {
+          "id": "C",
+          "text": "PEP cures established HIV infection"
+        },
+        {
+          "id": "D",
+          "text": "HIV spreads by ordinary hugs"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Not sharing needles reduces exposure; PEP is prevention, not a cure.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-023",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 29,
+      "question": "Which statement about latent TB infection is true?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Latent TB always spreads through touch"
+        },
+        {
+          "id": "B",
+          "text": "A person with latent TB cannot spread TB to others"
+        },
+        {
+          "id": "C",
+          "text": "Every person with latent TB has a severe cough"
+        },
+        {
+          "id": "D",
+          "text": "Latent TB is the same as contagious active TB disease"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Latent TB is not infectious.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-024",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 30,
+      "question": "What does multidrug-resistant TB mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The client refuses every medication"
+        },
+        {
+          "id": "B",
+          "text": "TB has no known cause"
+        },
+        {
+          "id": "C",
+          "text": "The bacteria resist certain medications used to treat TB"
+        },
+        {
+          "id": "D",
+          "text": "TB is always fatal"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Resistance means certain drugs no longer effectively kill or control the bacteria.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-025",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 30,
+      "question": "What should an HHA do after possible exposure to bloodborne or airborne infection?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait for symptoms before reporting"
+        },
+        {
+          "id": "B",
+          "text": "Keep the exposure private"
+        },
+        {
+          "id": "C",
+          "text": "Finish the week before reporting"
+        },
+        {
+          "id": "D",
+          "text": "Immediately report it and follow exposure procedures"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Prompt reporting allows timely evaluation and appropriate post-exposure care.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-026",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 30,
+      "question": "Which is the best hand hygiene approach emphasized for C. difficile in the workbook?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rely only on alcohol sanitizer after contamination"
+        },
+        {
+          "id": "B",
+          "text": "Wash hands with soap and water"
+        },
+        {
+          "id": "C",
+          "text": "Rinse briefly with cold water"
+        },
+        {
+          "id": "D",
+          "text": "Wear gloves and never wash hands"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Soap and water helps physically remove spores; follow agency infection-control guidance.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-027",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 30,
+      "question": "Which statement about MRSA is accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It can spread through contaminated objects as well as direct contact"
+        },
+        {
+          "id": "B",
+          "text": "It is a type of hepatitis"
+        },
+        {
+          "id": "C",
+          "text": "It is always an airborne infection"
+        },
+        {
+          "id": "D",
+          "text": "Handwashing never helps control it"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "MRSA can spread via contact, including contaminated items.",
+      "rapidReview": false
+    },
+    {
+      "id": "C5-028",
+      "chapter": 5,
+      "topic": "Infection Prevention and Standard Precautions",
+      "sourcePage": 31,
+      "question": "Who is responsible for providing appropriate PPE and training?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Employer"
+        },
+        {
+          "id": "B",
+          "text": "Client alone"
+        },
+        {
+          "id": "C",
+          "text": "The client's family"
+        },
+        {
+          "id": "D",
+          "text": "Employee alone"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The employer provides PPE and training; the employee uses PPE as instructed.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-001",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 33,
+      "question": "Which lifting technique best protects the back?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hold the load far from the body"
+        },
+        {
+          "id": "B",
+          "text": "Twist the waist while lifting"
+        },
+        {
+          "id": "C",
+          "text": "Bend forward at the waist with straight knees"
+        },
+        {
+          "id": "D",
+          "text": "Bend the knees, keep the back aligned and hold the object close"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Use leg muscles and keep the load close to reduce strain.",
+      "rapidReview": true
+    },
+    {
+      "id": "C6-002",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 33,
+      "question": "How can an HHA improve the base of support when standing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep the feet apart for stability"
+        },
+        {
+          "id": "B",
+          "text": "Cross the legs"
+        },
+        {
+          "id": "C",
+          "text": "Stand with both feet tightly together"
+        },
+        {
+          "id": "D",
+          "text": "Stand on tiptoes"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A wider base of support improves stability.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-003",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 33,
+      "question": "What is a fulcrum in body mechanics?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The floor under the feet"
+        },
+        {
+          "id": "B",
+          "text": "A pivot point such as a joint"
+        },
+        {
+          "id": "C",
+          "text": "A muscle infection"
+        },
+        {
+          "id": "D",
+          "text": "The weight of a shoe"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A fulcrum is the point around which a lever moves.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-004",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 33,
+      "question": "How should an HHA change direction while carrying an object?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep feet fixed while rotating the torso"
+        },
+        {
+          "id": "B",
+          "text": "Twist at the waist only"
+        },
+        {
+          "id": "C",
+          "text": "Lean backward suddenly"
+        },
+        {
+          "id": "D",
+          "text": "Turn the feet and entire body together"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Turning the whole body helps avoid twisting strain.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-005",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 34,
+      "question": "What should an HHA use to reach a high shelf?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A stable step stool"
+        },
+        {
+          "id": "B",
+          "text": "Tiptoes while stretching"
+        },
+        {
+          "id": "C",
+          "text": "An unstable chair"
+        },
+        {
+          "id": "D",
+          "text": "A kitchen counter to climb on"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A suitable step stool reduces overreaching and fall risk.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-006",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 34,
+      "question": "What can help when standing for long periods?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cross both legs while standing"
+        },
+        {
+          "id": "B",
+          "text": "Rest one foot on a footrest and alternate as needed"
+        },
+        {
+          "id": "C",
+          "text": "Hop on one foot"
+        },
+        {
+          "id": "D",
+          "text": "Stand with locked knees"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A footrest can relieve strain during prolonged standing.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-007",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 34,
+      "question": "Where should frequently used supplies be stored?",
+      "options": [
+        {
+          "id": "A",
+          "text": "On the floor behind furniture"
+        },
+        {
+          "id": "B",
+          "text": "On the highest shelf"
+        },
+        {
+          "id": "C",
+          "text": "In an attic"
+        },
+        {
+          "id": "D",
+          "text": "At an easy-to-reach height"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Accessible storage reduces reaching and bending.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-008",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 34,
+      "question": "Where should an adjustable bed generally be left after care?",
+      "options": [
+        {
+          "id": "A",
+          "text": "In a low, safe position"
+        },
+        {
+          "id": "B",
+          "text": "At its highest position"
+        },
+        {
+          "id": "C",
+          "text": "At a random height"
+        },
+        {
+          "id": "D",
+          "text": "At maximum height with wheels unlocked"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A low safe bed position helps reduce fall injury risk.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-009",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 35,
+      "question": "What position helps reduce choking risk while eating?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slightly reclined as a routine"
+        },
+        {
+          "id": "B",
+          "text": "Lying flat"
+        },
+        {
+          "id": "C",
+          "text": "Lying face down"
+        },
+        {
+          "id": "D",
+          "text": "Sitting upright"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "An upright position supports safer eating; follow the care plan.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-010",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 35,
+      "question": "How should pot handles be positioned on a stove?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Facing outward for easier grabbing"
+        },
+        {
+          "id": "B",
+          "text": "Turned toward the back, away from edges"
+        },
+        {
+          "id": "C",
+          "text": "Over the front edge"
+        },
+        {
+          "id": "D",
+          "text": "Over the walkway"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Inward handles reduce the risk of accidental spills and burns.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-011",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 35,
+      "question": "How often should a smoke alarm be tested?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only when moving house"
+        },
+        {
+          "id": "B",
+          "text": "Every five years"
+        },
+        {
+          "id": "C",
+          "text": "At least once a month"
+        },
+        {
+          "id": "D",
+          "text": "Only after a fire"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Monthly testing helps verify smoke alarms work.",
+      "rapidReview": true
+    },
+    {
+      "id": "C6-012",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 35,
+      "question": "What does RACE stand for in fire response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rescue, Alarm, Contain, Extinguish or Evacuate"
+        },
+        {
+          "id": "B",
+          "text": "Run, Aim, Call, Exit"
+        },
+        {
+          "id": "C",
+          "text": "Roll, Alarm, Carry, Escape"
+        },
+        {
+          "id": "D",
+          "text": "Rescue, Aim, Cover, Enter"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "RACE summarizes a fire-response sequence; evacuate if extinguishing is unsafe.",
+      "rapidReview": true
+    },
+    {
+      "id": "C6-013",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 35,
+      "question": "What does PASS stand for when using a fire extinguisher?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pull, Alarm, Sit, Spray"
+        },
+        {
+          "id": "B",
+          "text": "Push, Alert, Stop, Stand"
+        },
+        {
+          "id": "C",
+          "text": "Point, Avoid, Shake, Stop"
+        },
+        {
+          "id": "D",
+          "text": "Pull, Aim, Squeeze, Sweep"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Pull the pin, aim at the base, squeeze the handle, and sweep side to side.",
+      "rapidReview": true
+    },
+    {
+      "id": "C6-014",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 35,
+      "question": "If clothing catches fire, what should a person do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wave the burning clothing"
+        },
+        {
+          "id": "B",
+          "text": "Stand still without dropping"
+        },
+        {
+          "id": "C",
+          "text": "Run toward an open doorway"
+        },
+        {
+          "id": "D",
+          "text": "Stop, drop, cover the face and roll"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Stop, drop and roll helps smother flames on clothing.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-015",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 36,
+      "question": "What is the safest approach when driving in poor weather?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Drive faster to arrive sooner"
+        },
+        {
+          "id": "B",
+          "text": "Always drive at the posted maximum speed"
+        },
+        {
+          "id": "C",
+          "text": "Use the phone to check messages"
+        },
+        {
+          "id": "D",
+          "text": "Adjust speed for road and weather conditions"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Safe speed depends on conditions as well as legal limits.",
+      "rapidReview": false
+    },
+    {
+      "id": "C6-016",
+      "chapter": 6,
+      "topic": "Safety and Body Mechanics",
+      "sourcePage": 36,
+      "question": "What should an HHA do if approaching a client's home and feeling unsafe?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Park and ignore the concern"
+        },
+        {
+          "id": "B",
+          "text": "Confront strangers immediately"
+        },
+        {
+          "id": "C",
+          "text": "Continue to a safe place and contact the supervisor"
+        },
+        {
+          "id": "D",
+          "text": "Leave belongings visible in the car"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Personal safety comes first; notify the supervisor from a safe location.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-001",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 37,
+      "question": "What is a common sign of choking?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hands placed at the throat"
+        },
+        {
+          "id": "B",
+          "text": "Holding the wrist"
+        },
+        {
+          "id": "C",
+          "text": "Rubbing the knee"
+        },
+        {
+          "id": "D",
+          "text": "Clutching the ear"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hands at the throat are a widely recognized choking sign.",
+      "rapidReview": true
+    },
+    {
+      "id": "C7-002",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 37,
+      "question": "How should an aide seek consent from a conscious choking adult before helping?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask if the person is choking and whether help is wanted"
+        },
+        {
+          "id": "B",
+          "text": "Ask a spouse to sign a form first"
+        },
+        {
+          "id": "C",
+          "text": "Contact an attorney first"
+        },
+        {
+          "id": "D",
+          "text": "Wait for written permission while the person deteriorates"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Ask a responsive person for consent; activate emergency help as appropriate.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-003",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 37,
+      "question": "Which may be a sign of shock?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Happiness"
+        },
+        {
+          "id": "B",
+          "text": "Pale or bluish skin"
+        },
+        {
+          "id": "C",
+          "text": "Relaxation as the only sign"
+        },
+        {
+          "id": "D",
+          "text": "A normal appetite alone"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Shock can cause pale, cool or bluish skin and other serious symptoms.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-004",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 37,
+      "question": "A client may be having a heart attack. Which action is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give a cold drink and delay emergency help"
+        },
+        {
+          "id": "B",
+          "text": "Encourage the client to walk around"
+        },
+        {
+          "id": "C",
+          "text": "Leave the client alone to rest"
+        },
+        {
+          "id": "D",
+          "text": "Call emergency services, keep the client at rest and loosen tight clothing"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Suspected heart attack requires immediate emergency response; the workbook also emphasizes loosening tight clothing.",
+      "rapidReview": true
+    },
+    {
+      "id": "C7-005",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "How should external bleeding be controlled initially?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use bare hands when protection is available"
+        },
+        {
+          "id": "B",
+          "text": "Lower the wound and wait"
+        },
+        {
+          "id": "C",
+          "text": "Give aspirin"
+        },
+        {
+          "id": "D",
+          "text": "Apply firm direct pressure with a clean cloth or dressing and use appropriate protection"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Direct pressure helps control bleeding; get emergency assistance for severe bleeding.",
+      "rapidReview": true
+    },
+    {
+      "id": "C7-006",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "What should be used to cool a minor burn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grease"
+        },
+        {
+          "id": "B",
+          "text": "Butter"
+        },
+        {
+          "id": "C",
+          "text": "Cool, clean running water"
+        },
+        {
+          "id": "D",
+          "text": "Ice directly on the skin"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Cool water helps limit heat injury; avoid ice and greasy substances.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-007",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "How can an HHA protect a client during a seizure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hold the client down"
+        },
+        {
+          "id": "B",
+          "text": "Place an object in the mouth"
+        },
+        {
+          "id": "C",
+          "text": "Give water during the seizure"
+        },
+        {
+          "id": "D",
+          "text": "Move nearby dangerous objects away"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Clear hazards and avoid restraint or putting anything in the mouth.",
+      "rapidReview": true
+    },
+    {
+      "id": "C7-008",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "If a client begins to faint while standing, what should the HHA do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give water while unconscious"
+        },
+        {
+          "id": "B",
+          "text": "Help lower the client safely to the floor"
+        },
+        {
+          "id": "C",
+          "text": "Leave the client unattended"
+        },
+        {
+          "id": "D",
+          "text": "Help the client stand immediately"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Prevent falling, assess responsiveness and breathing, and seek help as needed.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-009",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "What position is appropriate for a conscious client with a nosebleed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stand with the head tilted backward"
+        },
+        {
+          "id": "B",
+          "text": "Lie flat with the head back"
+        },
+        {
+          "id": "C",
+          "text": "Sit upright and lean slightly forward"
+        },
+        {
+          "id": "D",
+          "text": "Lie face down"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Upright and forward positioning helps avoid swallowing blood; pinch the soft nose.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-010",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "A client has fallen. What should the HHA do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess safety, obtain needed help and promptly report the fall"
+        },
+        {
+          "id": "B",
+          "text": "Wait until the end of the shift"
+        },
+        {
+          "id": "C",
+          "text": "Start range-of-motion exercises on the floor"
+        },
+        {
+          "id": "D",
+          "text": "Tell the client to walk immediately"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Do not rush to move an injured client; report the incident and follow emergency procedures.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-011",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "Which is useful in a disaster supply kit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A hair dryer"
+        },
+        {
+          "id": "B",
+          "text": "Three pairs of dress shoes"
+        },
+        {
+          "id": "C",
+          "text": "A television set"
+        },
+        {
+          "id": "D",
+          "text": "A change of clothing"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Practical essentials such as clothing are appropriate disaster supplies.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-012",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 38,
+      "question": "How can an HHA stay informed during a disaster?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Listen to official emergency updates on a radio"
+        },
+        {
+          "id": "B",
+          "text": "Drive to a store to buy a newspaper"
+        },
+        {
+          "id": "C",
+          "text": "Ignore emergency announcements"
+        },
+        {
+          "id": "D",
+          "text": "Go outside to talk to neighbors during danger"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Official radio updates can provide warnings and instructions.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-013",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 39,
+      "question": "Where should a person seek shelter during a tornado?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Next to a window"
+        },
+        {
+          "id": "B",
+          "text": "Inside a sturdy building, away from windows"
+        },
+        {
+          "id": "C",
+          "text": "In a mobile home"
+        },
+        {
+          "id": "D",
+          "text": "Under a tree"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A sturdy building's lowest interior shelter is safer than exposed locations.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-014",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 39,
+      "question": "What is a safe choice during lightning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stand beneath a tall metal object"
+        },
+        {
+          "id": "B",
+          "text": "Stand under the tallest tree"
+        },
+        {
+          "id": "C",
+          "text": "Remain in water"
+        },
+        {
+          "id": "D",
+          "text": "Seek shelter in a substantial building"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A substantial building offers protection from lightning.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-015",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 39,
+      "question": "Which is appropriate during an earthquake while indoors?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Run toward a tall building outside"
+        },
+        {
+          "id": "B",
+          "text": "Drop, cover under sturdy furniture and hold on"
+        },
+        {
+          "id": "C",
+          "text": "Stand on tall furniture"
+        },
+        {
+          "id": "D",
+          "text": "Stand beside windows"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Protect the head and body under sturdy cover while shaking occurs.",
+      "rapidReview": false
+    },
+    {
+      "id": "C7-016",
+      "chapter": 7,
+      "topic": "Emergency Care and Disaster Preparation",
+      "sourcePage": 39,
+      "question": "If a safe escape path exists during an active assailant emergency, what should a person do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediately confront the assailant"
+        },
+        {
+          "id": "B",
+          "text": "Evacuate to safety"
+        },
+        {
+          "id": "C",
+          "text": "Remain in danger to make a phone call"
+        },
+        {
+          "id": "D",
+          "text": "Approach and argue with the assailant"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Escaping along a safe route is the preferred response when possible.",
+      "rapidReview": false
+    }
+  ]
+}
